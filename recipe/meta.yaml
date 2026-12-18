@@ -1,5 +1,5 @@
 {% set name = "trame-server" %}
-{% set version = "4.1.3" %}
+{% set version = "4.2.0" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: ba865232498c251aa1bac146f9fd20bb3ca6874179a1139103b07813773b674a
+  sha256: 9eb17770ec8f02da3ca8242dac2f443c6cd226f574a01fa8988d0a1ab8dd6777
 
 build:
   number: 0
